@@ -14,7 +14,9 @@ https://raw.githubusercontent.com/bielaiii/quantumultx_rules/main/local.list, ta
 
 ## 首次配置
 
-导入 [QuantumultX.conf](./QuantumultX.conf) 后在手机上添加机场订阅。整份导入会覆盖已有配置。模板不含机场订阅、证书、重写和任务。
+导入 [QuantumultX.conf](./QuantumultX.conf) 后在手机上添加机场订阅。整份导入会覆盖已有配置。模板包含远程和本地重写，不含机场订阅、证书和任务。
+
+已有配置若只需恢复重写，请先备份，再合并模板中的 `[rewrite_remote]` 和 `[rewrite_local]`，保留手机上的 `[mitm]`。刷新“自有分流”不会同步这两段。名为 `YouTube` 的停用重写已移除访问令牌，启用前请在手机上配置有效链接。
 
 YouTube 首选“YouTube优选”，在香港、台湾、日本和新加坡节点中按需测延迟，间隔 30 分钟，容差 80 毫秒。Google 默认跟随全球加速。要修改 `[general]`、`[dns]` 或 `[policy]`，请先备份再手动合并。
 
